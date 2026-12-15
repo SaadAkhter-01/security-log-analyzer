@@ -20,3 +20,9 @@
 - Started planning and drafting report Chapters 1 and 2 (Introduction, Problem Statement, and Background/Literature Review)
 - Tasks: Saad - synthetic dataset, ground-truth labels, and report Chapters 1–2 draft; Amina - review synthetic test cases and cross-check label consistency
 - Blockers: none
+## Week 4
+- Added rule and path configuration in `config/rules_config.json`
+- Implemented CSV log parser and event normalizer in `src/parser.py` with UTC timestamp parsing and malformed-row rejection tracking
+- Tested `src/parser.py` against `data/auth_logs.csv` (12 valid events, 3 rejected malformed rows)
+- Tasks: Saad - config schema, CSV parser/normalizer, and parser testing; Amina - review parsing rules and test edge cases
+- Blockers: none
