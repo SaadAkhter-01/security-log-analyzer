@@ -36,3 +36,8 @@
 - Added end-to-end pipeline runner in `src/main.py` and verified full execution (`12` valid events, `3` rejected malformed rows, `5` alerts saved to SQLite)
 - Tasks: Saad - SQLite schema/storage module, main pipeline runner, and end-to-end run; Amina - verify database tables/records and review pipeline output
 - Blockers: none
+## Week 7
+- Implemented evaluation module in `src/evaluator.py` comparing alert `evidence_rows` against `data/labels.csv` (`suspicious`, `normal`, `malformed`)
+- Computed Precision, Recall, F1-score, and False-Positive Rate (FPR) on `data/auth_logs.csv` (`TP=7`, `FP=0`, `FN=0`, `TN=5`, `Precision=1.0`, `Recall=1.0`, `F1=1.0`, `FPR=0.0`)
+- Tasks: Saad - evaluation logic and metric verification run; Amina - review confusion matrix counts (`TP/FP/FN/TN`) and edge-case labels
+- Blockers: none
