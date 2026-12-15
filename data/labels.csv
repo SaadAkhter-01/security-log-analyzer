@@ -1,0 +1,16 @@
+row_number,label,reason
+2,normal,Single normal login from known user and IP
+3,suspicious,Failed login attempt part of burst sequence
+4,suspicious,Failed login attempt part of burst sequence
+5,suspicious,Failed login attempt part of burst sequence
+6,suspicious,Failed login attempt part of burst sequence
+7,suspicious,Login succeeded right after multiple failures
+8,normal,Normal VPN login
+9,suspicious,Privilege change on service account
+10,suspicious,Access denied event on restricted module
+11,normal,Single failed login without burst or immediate escalation
+12,normal,Normal VPN login
+13,normal,Routine activity event
+14,malformed,Missing username field
+15,malformed,Invalid timestamp value
+16,malformed,Incomplete column count

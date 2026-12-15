@@ -14,3 +14,9 @@
 - Created `docs/dataset_notes.md` with raw CSV fields, initial normalized event schema, and malformed-record handling rules
 - Tasks: Saad - literature matrix & dataset schema notes; Amina - review log fields & schema alignment
 - Blockers: none
+## Week 3
+- Created synthetic dataset (`data/auth_logs.csv`) with normal events, suspicious authentication/access patterns, and malformed rows
+- Created ground-truth labels file (`data/labels.csv`) mapping dataset rows to `normal`, `suspicious`, and `malformed`
+- Started planning and drafting report Chapters 1 and 2 (Introduction, Problem Statement, and Background/Literature Review)
+- Tasks: Saad - synthetic dataset, ground-truth labels, and report Chapters 1–2 draft; Amina - review synthetic test cases and cross-check label consistency
+- Blockers: none

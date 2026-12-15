@@ -1,0 +1,16 @@
+timestamp,source,event_type,username,source_ip,message
+2026-12-10T08:00:05Z,auth_service,LOGIN_SUCCESS,user_ali,192.0.2.10,User logged in normally
+2026-12-10T08:01:12Z,ssh_gateway,LOGIN_FAILED,admin_test,198.51.100.23,Invalid password for admin_test
+2026-12-10T08:01:25Z,ssh_gateway,LOGIN_FAILED,admin_test,198.51.100.23,Invalid password for admin_test
+2026-12-10T08:01:40Z,ssh_gateway,LOGIN_FAILED,admin_test,198.51.100.23,Invalid password for admin_test
+2026-12-10T08:01:55Z,ssh_gateway,LOGIN_FAILED,admin_test,198.51.100.23,Invalid password for admin_test
+2026-12-10T08:02:10Z,ssh_gateway,LOGIN_SUCCESS,admin_test,198.51.100.23,Admin login succeeded after failures
+2026-12-10T08:05:00Z,vpn_portal,LOGIN_SUCCESS,user_sana,192.0.2.15,VPN session established
+2026-12-10T08:06:30Z,auth_service,PRIVILEGE_CHANGE,svc_backup,192.0.2.20,Role changed to elevated operator
+2026-12-10T08:07:15Z,auth_service,ACCESS_DENIED,user_ali,192.0.2.10,Unauthorized access to restricted module
+2026-12-10T08:08:00Z,ssh_gateway,LOGIN_FAILED,user_bilal,203.0.113.45,Authentication failed
+2026-12-10T08:09:10Z,vpn_portal,LOGIN_SUCCESS,user_bilal,203.0.113.45,VPN login succeeded
+2026-12-10T08:10:00Z,auth_service,EVENT_ACTIVITY,user_sana,192.0.2.15,Profile settings viewed
+2026-12-10T08:12:00Z,auth_service,LOGIN_SUCCESS,,192.0.2.11,Missing username row for testing parser
+invalid-timestamp,ssh_gateway,LOGIN_FAILED,user_ali,198.51.100.99,Malformed timestamp row
+2026-12-10T08:15:00Z,vpn_portal,LOGIN_SUCCESS,user_ali
