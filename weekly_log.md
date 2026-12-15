@@ -41,3 +41,8 @@
 - Computed Precision, Recall, F1-score, and False-Positive Rate (FPR) on `data/auth_logs.csv` (`TP=7`, `FP=0`, `FN=0`, `TN=5`, `Precision=1.0`, `Recall=1.0`, `F1=1.0`, `FPR=0.0`)
 - Tasks: Saad - evaluation logic and metric verification run; Amina - review confusion matrix counts (`TP/FP/FN/TN`) and edge-case labels
 - Blockers: none
+## Week 8
+- Added automated unit tests in `tests/test_pipeline.py` covering CSV parsing/malformed row handling, threat detection rules, and evaluation metrics
+- Verified test suite passes cleanly (`OK`) with `unittest`
+- Tasks: Saad - unit test implementation and verification; Amina - review test cases and plan remaining report sections
+- Blockers: none
