@@ -61,3 +61,8 @@
 - Reviewed repository readiness for final demonstration and submission
 - Tasks: Saad - README update and run command verification; Amina - final check of documentation and deliverables
 - Blockers: none
+## Week 12
+- Completed final end-to-end verification of the pipeline (`src/main.py`), SQLite database (`output/alerts.db`), evaluation metrics (`src/evaluator.py`), and unit test suite (`tests/test_pipeline.py`)
+- Finalized project documentation (`README.md` and `docs/report_chapters_1_2.md` through `docs/report_chapter_5_conclusion.md`) for final submission and viva/demo
+- Tasks: Saad - final pipeline & test verification run and demo walkthrough; Amina - final report and presentation review
+- Blockers: none
