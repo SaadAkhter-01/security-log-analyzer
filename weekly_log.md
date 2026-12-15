@@ -51,3 +51,8 @@
 - Documented ground-truth evaluation results (`TP=7`, `FP=0`, `FN=0`, `TN=5`, `Precision=1.0`, `Recall=1.0`, `F1=1.0`, `FPR=0.0`)
 - Tasks: Saad - Chapters 3 and 4 draft and metrics table; Amina - review architecture flow and rule descriptions
 - Blockers: none
+## Week 10
+- Drafted report Chapter 5 in `docs/report_chapter_5_conclusion.md` covering limitations, future enhancements, and final project conclusions
+- Reviewed end-to-end documentation coverage across Chapters 1–5
+- Tasks: Saad - Chapter 5 draft and limitations/future work notes; Amina - review conclusion and verify metric alignment
+- Blockers: none
