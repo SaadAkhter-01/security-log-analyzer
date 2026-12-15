@@ -46,3 +46,8 @@
 - Verified test suite passes cleanly (`OK`) with `unittest`
 - Tasks: Saad - unit test implementation and verification; Amina - review test cases and plan remaining report sections
 - Blockers: none
+## Week 9
+- Drafted report Chapters 3 and 4 in `docs/report_chapters_3_4.md` covering system architecture, the four detection rules, SQLite storage, unit testing, and evaluation metrics
+- Documented ground-truth evaluation results (`TP=7`, `FP=0`, `FN=0`, `TN=5`, `Precision=1.0`, `Recall=1.0`, `F1=1.0`, `FPR=0.0`)
+- Tasks: Saad - Chapters 3 and 4 draft and metrics table; Amina - review architecture flow and rule descriptions
+- Blockers: none
