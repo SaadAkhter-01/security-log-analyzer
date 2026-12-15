@@ -31,3 +31,8 @@
 - Verified detection output against `data/auth_logs.csv` with `src/parser.py`, confirming alerts and supporting `evidence_rows`
 - Tasks: Saad - detection rules, alert engine, and verification runs; Amina - review rule thresholds, severities, and alert evidence fields
 - Blockers: none
+## Week 6
+- Implemented SQLite storage module in `src/storage.py` (`events`, `alerts`, and `run_summaries` tables) persisting normalized events, evidence-backed alerts, and run stats to `output/alerts.db`
+- Added end-to-end pipeline runner in `src/main.py` and verified full execution (`12` valid events, `3` rejected malformed rows, `5` alerts saved to SQLite)
+- Tasks: Saad - SQLite schema/storage module, main pipeline runner, and end-to-end run; Amina - verify database tables/records and review pipeline output
+- Blockers: none
