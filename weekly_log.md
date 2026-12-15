@@ -26,3 +26,8 @@
 - Tested `src/parser.py` against `data/auth_logs.csv` (12 valid events, 3 rejected malformed rows)
 - Tasks: Saad - config schema, CSV parser/normalizer, and parser testing; Amina - review parsing rules and test edge cases
 - Blockers: none
+## Week 5
+- Implemented four rule-based detection functions and an evidence-backed alert engine in `src/detector.py` driven by `config/rules_config.json`
+- Verified detection output against `data/auth_logs.csv` with `src/parser.py`, confirming alerts and supporting `evidence_rows`
+- Tasks: Saad - detection rules, alert engine, and verification runs; Amina - review rule thresholds, severities, and alert evidence fields
+- Blockers: none
