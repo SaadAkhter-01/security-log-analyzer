@@ -56,3 +56,8 @@
 - Reviewed end-to-end documentation coverage across Chapters 1–5
 - Tasks: Saad - Chapter 5 draft and limitations/future work notes; Amina - review conclusion and verify metric alignment
 - Blockers: none
+## Week 11
+- Updated `README.md` with complete project structure, team/supervision details, detection rules, run/test/evaluation commands, and ground-truth metrics
+- Reviewed repository readiness for final demonstration and submission
+- Tasks: Saad - README update and run command verification; Amina - final check of documentation and deliverables
+- Blockers: none
